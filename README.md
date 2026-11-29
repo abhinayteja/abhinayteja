@@ -15,7 +15,8 @@
 *Building things, breaking things, and learning how everything works.*
 
 <img src="https://komarev.com/ghpvc/?username=abhinayteja&label=PROFILE+VIEWS&color=ff6b35&style=for-the-badge" alt="Profile Views" />
-
+<img src="https://img.shields.io/github/followers/abhinayteja?style=for-the-badge&color=blue" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/abhinayteja?style=for-the-badge&color=yellow" alt="Stars"/>
 </div>
 
 ---
