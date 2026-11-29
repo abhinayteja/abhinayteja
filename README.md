@@ -50,10 +50,10 @@ const abhinay = {
 <a href="https://github.com/abhinayteja">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="YOUR_LINKEDIN_URL">
+<a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/abhinay-teja-221193313/)">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:abhinaytejadev@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -66,25 +66,25 @@ const abhinay = {
 ### Programming Languages
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,go" />
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,go" />
 </div>
 
 ### Frontend Development
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" />
 </div>
 
 ### Backend & Databases
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,sqllite" />
+<img src="https://skillicons.dev/icons?i=nodejs,sqlite" />
 </div>
 
 ### Developer Tools
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 </div>
 
 ---
@@ -98,26 +98,6 @@ const abhinay = {
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=abhinayteja&theme=tokyonight&hide_border=true" />
 
 <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinayteja&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=abhinayteja&theme=algolia&no-frame=true&no-bg=true&margin-w=4" width="100%" />
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/abhinayteja/abhinayteja/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
 
