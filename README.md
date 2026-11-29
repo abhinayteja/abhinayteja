@@ -78,7 +78,7 @@ const abhinay = {
 ### Backend & Databases
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,express,postgres,mongodb,sqlite" />
+<img src="https://skillicons.dev/icons?i=nodejs,sqllite" />
 </div>
 
 ### Developer Tools
