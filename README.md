@@ -1,10 +1,10 @@
-# 👋 Hey, I'm Abhinay Teja!
+# Hey, I'm Abhinay Teja!
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Abhinay%20Teja&fontSize=42&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%" />
 
-### 🚀 Aspiring AI Engineer | Full Stack Developer | CSE Student
+### 🚀 Aspiring AI Engineer | Full Stack Developer X AI | CSE Student
 
 *Building things, breaking things, and learning how everything works.*
 
@@ -21,7 +21,7 @@ const abhinay = {
     name: "Abhinay Teja",
     location: "India 🇮🇳",
     education: "Computer Science Engineering",
-    currentFocus: ["AI Engineering", "Full Stack Development", "DSA"],
+    currentFocus: ["AI Engineering", "Full Stack Development X AI", "DSA"],
     learning: ["C++", "Python", "Next.js", "FastAPI", "Go"],
     interests: [
         "Artificial Intelligence",
@@ -34,16 +34,15 @@ const abhinay = {
 };
 ```
 
-- 🎓 Computer Science Engineering student.
-- 🤖 Exploring AI Engineering and agentic AI systems.
-- 💻 Learning by building real-world projects.
-- 🌱 Improving problem-solving through DSA and competitive programming.
-- 🎯 Preparing for GATE DA.
-- ⚡ Interested in turning ideas into working products.
+-  Computer Science Engineering student.
+-  Exploring AI Engineering and agentic AI systems.
+-  Learning by building real-world projects.
+-  Improving problem-solving through DSA and competitive programming.
+-  Interested in turning ideas into working products.
 
 ---
 
-## 🌐 Let's Connect
+## Let's Connect
 
 <div align="center">
 
@@ -53,7 +52,7 @@ const abhinay = {
 <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/abhinay-teja-221193313/)">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:abhinaytejadev@gmail.com">
+<a href="abhinaytejadev@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -89,7 +88,7 @@ const abhinay = {
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
