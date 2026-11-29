@@ -29,7 +29,7 @@ const abhinay = {
     location: "India 🇮🇳",
     education: "Computer Science Engineering",
     currentFocus: ["AI Engineering", "Full Stack Development X AI", "DSA"],
-    learning: ["C++", "Python", "Next.js", "FastAPI", "Go"],
+    learning: ["C++", "Python", "Next.js", "Go"],
     interests: [
         "Artificial Intelligence",
         "Building AI Systems",
