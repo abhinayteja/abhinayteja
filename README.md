@@ -4,6 +4,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Abhinay%20Teja&fontSize=42&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%" />
 
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=30&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hey+There!+👋;Computer+Science+Student;Aspiring+AI+Engineer;Learning+DSA+%26+Backend+Development;Turning+Ideas+Into+Code+🚀" />
+
+</div>
+
 ### 🚀 Aspiring AI Engineer | Full Stack Developer X AI | CSE Student
 
 *Building things, breaking things, and learning how everything works.*
