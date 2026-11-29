@@ -19,7 +19,7 @@
 <img src="https://img.shields.io/github/stars/abhinayteja?style=for-the-badge&color=yellow" alt="Stars"/>
 </div>
 
----
+----------------------------
 
 ## 🎯 About Me
 
@@ -47,7 +47,7 @@ const abhinay = {
 -  Improving problem-solving through DSA and competitive programming.
 -  Interested in turning ideas into working products.
 
----
+----------------------------
 
 ## 🛠️ Tech Stack & Tools
 
@@ -75,21 +75,28 @@ const abhinay = {
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 </div>
 
----
+----------------------------
 
 ## GitHub Analytics
+
 
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhinayteja&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=abhinayteja&theme=tokyonight&hide_border=true" />
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinayteja&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://streak-stats.demolab.com?user=abhinayteja&theme=tokyonight&hide_border=true" />
 
 </div>
 
----
+<div align="center">
+
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinayteja&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+</div>
+
+<br/>
+
+----------------------------
 
 ## 💭 Developer Quote
 
@@ -101,7 +108,7 @@ const abhinay = {
 
 </div>
 
-----------
+----------------------------
 
 ## Let's Connect
 
@@ -119,8 +126,7 @@ const abhinay = {
 
 </div>
 
----
----
+----------------------------
 
 <div align="center">
 
