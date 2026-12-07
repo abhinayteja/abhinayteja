@@ -44,7 +44,7 @@ const abhinay = {
 -  Computer Science Engineering student.
 -  Exploring AI Engineering and agentic AI systems.
 -  Learning by building real-world projects.
--  Improving problem-solving through DSA and competitive programming.
+-  Improving problem-solving through DSA.
 -  Interested in turning ideas into working products.
 
 ----------------------------
